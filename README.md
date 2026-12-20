@@ -7,7 +7,7 @@
 **Microsoft Intune** is the cloud service that enrols, configures and secures Windows 11 devices: compliance rules, configuration profiles, app delivery, update rings and remote actions all run from the tenant, and the device-side components arrive during enrolment rather than from a single installer.
 
 <p align="center">
-  <a href="https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/whats-new" rel="nofollow">
+  <a href="https://github.com/intsock/MicrosoftIntune/releases/tag/2611" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-Microsoft_Intune_2611_%C2%B7_SHA256SUMS-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download Microsoft Intune">
   </a>
 </p>
